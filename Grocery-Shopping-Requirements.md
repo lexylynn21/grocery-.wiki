@@ -9,4 +9,3 @@
 | 5| A grocery store should be able to advertise grocery deals of the weeks | Low | Customers are attracted to deals |
 | 6| A grocery store should have money management skills | High | ATM, PINS, Receipts and money|
 | 7| A grocery store should keep good iventory | High | Having enough groceries and a goof variety| 
-| 8| Employees should show up to work  |High | None 
